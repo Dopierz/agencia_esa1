@@ -4,9 +4,9 @@
 -- ============================================
 
 -- SustituiR xxx por la iniciales del ALUMN@
-DROP DATABASE IF  EXISTS agencia_esa_xxx;  
-CREATE DATABASE if not exists agencia_esa_xxx;
-USE agencia_esa_xxx;
+DROP DATABASE IF  EXISTS agencia_esa_ejp;  
+CREATE DATABASE if not exists agencia_esa_ejp;
+USE agencia_esa_ejp;
 
 -- ============================================
 -- TABLA: T_NAVE
