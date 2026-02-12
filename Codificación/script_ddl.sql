@@ -7,7 +7,7 @@
 DROP DATABASE IF  EXISTS agencia_esa_ejp;  
 CREATE DATABASE if not exists agencia_esa_ejp;
 USE agencia_esa_ejp;
-
+fecha: 22/01/26
 -- ============================================
 -- TABLA: T_NAVE
 -- ============================================
@@ -418,3 +418,4 @@ INSERT INTO T_TRIPULANTE_MISION VALUES
 (25, 5, 'Piloto'),
 (25, 6, 'Ingeniero'),
 (25, 13, 'Comunicaciones');
+
